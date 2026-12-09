@@ -139,6 +139,14 @@ Research and due diligence across complex contracts, transactions, and wallets. 
 **[Article and Examples](https://x.com/andrewhong5297/status/2025973649212088721)**
 **[Herd Explorer](http://herd.eco/)**
 
+### Scavenger Security Labs
+
+Hosted remote MCP server (`https://api.leanupjs.org/mcp`) exposing 5 pay-per-call Base USDC x402 security audit tools (`solana_rug_check`, `evm_token_check`, `evm_hook_check`, `wallet_risk_check`, `url_safety_check`) for EVM/Solana token risk, EVM bytecode hooks, wallet risk, and SSRF/TLS URL safety.
+
+**[Website](https://api.leanupjs.org)**
+**[Remote MCP](https://api.leanupjs.org/mcp)**
+**[Docs](https://api.leanupjs.org/docs)**
+
 ## Developer Tools
 
 Skills and tools to enhance your agent's Ethereum knowledge.
