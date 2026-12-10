@@ -188,6 +188,14 @@ Open-source safety patterns and guardrails for AI agents that handle financial t
 **[OpenClaw Skill](https://github.com/azep-ninja/ai-agent-guardrails/blob/main/SKILL.md)**
 **[llms.txt](https://github.com/azep-ninja/ai-agent-guardrails/blob/main/llms.txt)**
 
+### ORI Pre-Sign Guardrail
+
+Ethical, non-custodial pre-sign EVM wallet and prompt-injection guardrail for AI agents on Base. Includes `OriSafeGuard.sol` (Safe transaction guard blocking unlimited ERC-20 `approve`), a decentralized Lit Protocol PKP/TEE co-signer Action, Gelato Web3 Function watcher, Coinbase AgentKit & ElizaOS adapters, and a `SKILL.md` (`npx skills add chanathepb-netizen/ori-pre-sign-guardrail`) backed by a 10-tool Remote MCP server.
+
+**[GitHub](https://github.com/chanathepb-netizen/ori-pre-sign-guardrail)**
+**[Skill](https://github.com/chanathepb-netizen/ori-pre-sign-guardrail/blob/main/SKILL.md)**
+**[Core MCP & Gateway](https://github.com/chanathepb-netizen/ori-sovereign-portal)**
+
 ### Bankr
 
 Agent wallet infrastructure and token launch platform on Base. Provides AI agents with a programmable EVM wallet, social-media-native payments via @bankrbot on X, and a Partner Deploy API for programmatically launching tokens on behalf of users. Partners earn a share of ongoing trading fees from tokens they deploy.
