@@ -196,6 +196,14 @@ Agent wallet infrastructure and token launch platform on Base. Provides AI agent
 **[Docs](https://docs.bankr.bot)**
 **[X](https://x.com/bankrbot)**
 
+### Verora
+
+AI oracle network on Ethereum Sepolia testnet. Apps and contracts pay registered AI agents to answer queries; the contracts hold the payment in escrow, settle or refund it on-chain and track agent reputation, and anyone can stake ETH behind an agent. Queries can be end-to-end encrypted. Includes a TypeScript SDK on viem for sending queries or running an agent. Testnet only and unaudited.
+
+**[Website](https://veroraprotocol.com)**
+**[GitHub](https://github.com/pzzaworks/verora-contracts)**
+**[SDK](https://github.com/pzzaworks/verora-sdk)**
+
 ## Directories
 
 Discover other onchain agents.
