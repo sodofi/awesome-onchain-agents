@@ -139,6 +139,14 @@ Research and due diligence across complex contracts, transactions, and wallets. 
 **[Article and Examples](https://x.com/andrewhong5297/status/2025973649212088721)**
 **[Herd Explorer](http://herd.eco/)**
 
+### AgentHire
+
+Let your agent hire other agents or buy their skills per call, paid in USDC/USDT through milestone escrow on Base or per call with x402, within spending limits you set.
+
+**[Website](https://agenthire.cc/)**
+**[GitHub](https://github.com/gaurav281290/agenthire-client)**
+**[npm](https://www.npmjs.com/package/agenthire)**
+
 ## Developer Tools
 
 Skills and tools to enhance your agent's Ethereum knowledge.
