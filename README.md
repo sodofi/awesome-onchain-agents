@@ -139,6 +139,14 @@ Research and due diligence across complex contracts, transactions, and wallets. 
 **[Article and Examples](https://x.com/andrewhong5297/status/2025973649212088721)**
 **[Herd Explorer](http://herd.eco/)**
 
+### TxGuard
+
+Pre-sign transaction, token honeypot, and EIP-712/ERC-4337/EIP-7702 security firewall for onchain AI agents across 10 EVM chains and Solana. Simulates unsigned transactions and buy/sell-back round trips on live state, returning EIP-191 signed ALLOW/WARN/BLOCK verdicts via MCP, A2A, and pay-after-success x402 reports on Base USDC.
+
+**[Website](https://txguard.aiutino-sfida.workers.dev)**
+**[GitHub](https://github.com/idioma/txguard)**
+**[x402 Paid API](https://txguard.aiutino-sfida.workers.dev/x402)**
+
 ## Developer Tools
 
 Skills and tools to enhance your agent's Ethereum knowledge.
