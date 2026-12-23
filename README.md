@@ -139,6 +139,13 @@ Research and due diligence across complex contracts, transactions, and wallets. 
 **[Article and Examples](https://x.com/andrewhong5297/status/2025973649212088721)**
 **[Herd Explorer](http://herd.eco/)**
 
+### SwapRoute MCP
+
+Non-custodial cross-chain swap MCP server and CLI for AI agents. It returns live swap quotes and unsigned transactions that the user's own wallet reviews, signs and broadcasts; it never holds keys or funds. Covers Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain, Avalanche, Solana, TON and Sui. The 0.25% fee is shown in every quote.
+
+**[Website](https://botshelfvampire.github.io/swaproute-mcp/)**
+**[GitHub](https://github.com/BotShelfVampire/swaproute-mcp)**
+
 ## Developer Tools
 
 Skills and tools to enhance your agent's Ethereum knowledge.
