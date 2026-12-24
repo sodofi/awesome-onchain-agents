@@ -139,6 +139,13 @@ Research and due diligence across complex contracts, transactions, and wallets. 
 **[Article and Examples](https://x.com/andrewhong5297/status/2025973649212088721)**
 **[Herd Explorer](http://herd.eco/)**
 
+### Bitpont MCP
+
+Look up Ethereum swap pairs by token symbol and compare contract addresses before requesting a quote. Public lookups require no wallet. Separate tools support transaction preparation and signed submission.
+
+**[Website](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/)**
+**[GitHub](https://github.com/bitpont/mcp-server)**
+
 ## Developer Tools
 
 Skills and tools to enhance your agent's Ethereum knowledge.
