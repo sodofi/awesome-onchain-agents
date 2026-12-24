@@ -141,7 +141,7 @@ Research and due diligence across complex contracts, transactions, and wallets. 
 
 ### Nuluvium
 
-Lets an AI agent trade Robinhood Chain stock tokens without the trades tracing back to it: a shielded USDG balance, orders split into random pieces bought from fresh addresses. Testnet only, not audited.
+Lets an AI agent trade Robinhood Chain stock tokens without the trades tracing back to it: a shielded USDG balance, orders split into random pieces bought from fresh addresses. Live on Robinhood Chain mainnet (real USDG), with testnet for practice. Not audited.
 
 **[Website](https://nuluvium.com/)**
 **[GitHub](https://github.com/nuluviumhq/nuluvium/tree/main/mcp)**
