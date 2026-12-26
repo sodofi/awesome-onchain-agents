@@ -139,6 +139,14 @@ Research and due diligence across complex contracts, transactions, and wallets. 
 **[Article and Examples](https://x.com/andrewhong5297/status/2025973649212088721)**
 **[Herd Explorer](http://herd.eco/)**
 
+### SwapRail
+
+Non-custodial DEX swap aggregator for onchain AI agents across 10 EVM chains. Returns best-route quotes over 100+ DEXs and unsigned swap transactions that the user's own wallet signs, via MCP, A2A, REST and x402, with an optional TxGuard pre-sign safety check.
+
+**[Website](https://swaprail.aiutino-sfida.workers.dev)**
+**[GitHub](https://github.com/idioma/swaprail)**
+**[Docs](https://swaprail.aiutino-sfida.workers.dev/docs)**
+
 ## Developer Tools
 
 Skills and tools to enhance your agent's Ethereum knowledge.
