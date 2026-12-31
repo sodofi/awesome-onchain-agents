@@ -196,6 +196,14 @@ Agent wallet infrastructure and token launch platform on Base. Provides AI agent
 **[Docs](https://docs.bankr.bot)**
 **[X](https://x.com/bankrbot)**
 
+### Silent.Exchange
+
+No-account crypto swap API covering ETH and 1,100+ coins and networks, with an OpenAPI spec and an agent skill that walks an agent through a swap for its user. Coins go to a wallet address the user chooses.
+
+**[Website](https://silent.exchange/)**
+**[Docs](https://silent.exchange/developers)**
+**[Skill](https://silent.exchange/skill.md)**
+
 ## Directories
 
 Discover other onchain agents.
